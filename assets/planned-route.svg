@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 282" font-family="Arial, sans-serif" font-size="17" fill="#e2edf4">
+  <title>CombRover navigating around an obstacle</title>
+  <style>
+    /* Enlarge labels when the diagram is displayed at a small size. */
+    @media (max-width: 400px) { text { font-size: 20px; } }
+  </style>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#466079"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="282" rx="16" fill="#192e45"/>
+  <rect width="480" height="282" rx="16" fill="url(#grid)"/>
+
+  <!-- The scan ends at the near face of the obstacle. -->
+  <path d="M101 157L216 126V186Z" fill="#74c1d0" opacity=".12"/>
+  <g fill="none" stroke="#82d2df" stroke-width="1.5">
+    <path d="M101 157L216 126M101 157H216M101 157L216 186"/>
+  </g>
+  <rect x="216" y="102" width="88" height="94" rx="4" fill="#344c60" stroke="#849aac"/>
+  <g fill="#a8e3ea">
+    <circle cx="216" cy="126" r="3"/><circle cx="216" cy="157" r="3"/><circle cx="216" cy="186" r="3"/>
+  </g>
+  <text x="260" y="154" text-anchor="middle">Obstacle</text>
+
+  <!-- Leave clearance above the obstacle before approaching the goal. -->
+  <path d="M112 156C153 156 150 68 205 68H311C357 68 351 151 402 151" fill="none" stroke="#b5d884" stroke-width="3" stroke-dasharray="7 6"/>
+  <path d="m267 62 10 6-10 6" fill="none" stroke="#b5d884" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="408" cy="151" r="11" fill="#192e45" stroke="#ffda71" stroke-width="2"/>
+  <circle cx="408" cy="151" r="4" fill="#ffda71"/>
+  <text x="408" y="125" text-anchor="middle">Goal</text>
+
+  <g transform="translate(82 157)">
+    <g fill="#192e45" stroke="#bdd0de" stroke-width="2">
+      <rect x="-25" y="-25" width="22" height="10" rx="3"/>
+      <rect x="6" y="-25" width="22" height="10" rx="3"/>
+      <rect x="-25" y="15" width="22" height="10" rx="3"/>
+      <rect x="6" y="15" width="22" height="10" rx="3"/>
+    </g>
+    <rect x="-30" y="-17" width="62" height="34" rx="6" fill="#ced9e4"/>
+    <circle cx="-5" cy="0" r="9" fill="#5f4b8b"/>
+    <path d="m15 -6 9 6-9 6" fill="#192e45"/>
+  </g>
+  <text x="82" y="208" text-anchor="middle" font-weight="bold">CombRover</text>
+
+  <path d="M24 227H456" stroke="#52697c"/>
+  <path d="M27 254h30" stroke="#82d2df" stroke-width="2"/>
+  <circle cx="57" cy="254" r="3" fill="#a8e3ea"/>
+  <text x="69" y="260">Sensor readings</text>
+  <path d="M246 254h33" stroke="#b5d884" stroke-width="3" stroke-dasharray="7 6"/>
+  <text x="290" y="260">Planned route</text>
+</svg>
