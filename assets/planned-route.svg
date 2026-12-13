@@ -1,53 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 282" font-family="Noto Sans, Arial, sans-serif" font-size="17" fill="#e2edf4">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" font-family="Noto Sans, Arial, sans-serif" font-size="17" fill="#e2edf4">
   <title>CombRover navigating around an obstacle</title>
   <style>
     @font-face { font-family: "Noto Sans"; font-weight: 100 900; src: url("data:font/woff2;base64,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") format("woff2"); }
+    .halo { stroke: #192e45; stroke-width: 8px; stroke-linejoin: round; paint-order: stroke; }
     /* Enlarge labels when the diagram is displayed at a small size. */
     @media (max-width: 400px) { text { font-size: 20px; } .obstacle { font-size: 18px; } }
   </style>
   <defs>
     <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#466079"/>
+      <circle cx="8" cy="8" r=".9" fill="#40596f"/>
     </pattern>
   </defs>
-  <rect width="480" height="282" rx="16" fill="#192e45"/>
-  <rect width="480" height="282" rx="16" fill="url(#grid)"/>
+  <rect width="480" height="300" rx="16" fill="#192e45"/>
+  <path d="M16 0H464a16 16 0 0 1 16 16V232H0V16A16 16 0 0 1 16 0Z" fill="url(#grid)"/>
 
-  <!-- The scan ends at the near face of the obstacle. -->
-  <path d="M101 157L216 126V186Z" fill="#74c1d0" opacity=".12"/>
-  <g fill="none" stroke="#82d2df" stroke-width="1.5">
-    <path d="M101 157L216 126M101 157H216M101 157L216 186"/>
-  </g>
-  <rect x="216" y="102" width="88" height="94" rx="4" fill="#344c60" stroke="#849aac"/>
+  <!-- Robot, obstacle and goal share the axis y = 140. The scan ends at the near face of the obstacle. -->
+  <path d="M112 140L194 108V172Z" fill="#74c1d0" opacity=".14"/>
+  <path d="M194 108L112 140L194 172M112 140H194" fill="none" stroke="#82d2df" stroke-width="1.5"/>
+  <rect x="194" y="94" width="92" height="92" rx="6" fill="#344c60" stroke="#849aac" stroke-width="1.5"/>
   <g fill="#a8e3ea">
-    <circle cx="216" cy="126" r="3"/><circle cx="216" cy="157" r="3"/><circle cx="216" cy="186" r="3"/>
+    <circle cx="194" cy="108" r="3"/><circle cx="194" cy="140" r="3"/><circle cx="194" cy="172" r="3"/>
   </g>
-  <text class="obstacle" x="260" y="154" text-anchor="middle">Obstacle</text>
+  <text class="obstacle" x="240" y="146" text-anchor="middle">Obstacle</text>
 
   <!-- Leave clearance above the obstacle before approaching the goal. -->
-  <path d="M112 156C153 156 150 68 205 68H311C357 68 351 151 402 151" fill="none" stroke="#b5d884" stroke-width="3" stroke-dasharray="7 6"/>
-  <path d="m267 62 10 6-10 6" fill="none" stroke="#b5d884" stroke-width="3" stroke-linejoin="round"/>
-  <circle cx="408" cy="151" r="11" fill="#192e45" stroke="#ffda71" stroke-width="2"/>
-  <circle cx="408" cy="151" r="4" fill="#ffda71"/>
-  <text x="408" y="125" text-anchor="middle">Goal</text>
+  <path d="M113 140C154 140 146 52 200 52H280C334 52 326 140 387 140" fill="none" stroke="#b5d884" stroke-width="3" stroke-dasharray="8 6"/>
+  <path d="m235 45 11 7-11 7" fill="none" stroke="#b5d884" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="400" cy="140" r="12" fill="#192e45" stroke="#ffda71" stroke-width="2"/>
+  <circle cx="400" cy="140" r="4.5" fill="#ffda71"/>
 
-  <g transform="translate(82 157)">
+  <g transform="translate(80 140)">
     <g fill="#192e45" stroke="#bdd0de" stroke-width="2">
-      <rect x="-25" y="-25" width="22" height="10" rx="3"/>
-      <rect x="6" y="-25" width="22" height="10" rx="3"/>
-      <rect x="-25" y="15" width="22" height="10" rx="3"/>
-      <rect x="6" y="15" width="22" height="10" rx="3"/>
+      <rect x="-26" y="-25" width="22" height="10" rx="3"/>
+      <rect x="4" y="-25" width="22" height="10" rx="3"/>
+      <rect x="-26" y="15" width="22" height="10" rx="3"/>
+      <rect x="4" y="15" width="22" height="10" rx="3"/>
     </g>
-    <rect x="-30" y="-17" width="62" height="34" rx="6" fill="#ced9e4"/>
-    <circle cx="-5" cy="0" r="9" fill="#5f4b8b"/>
-    <path d="m15 -6 9 6-9 6" fill="#192e45"/>
+    <rect x="-32" y="-17" width="64" height="34" rx="6" fill="#ced9e4"/>
+    <circle cx="-7" cy="0" r="9" fill="#5f4b8b"/>
+    <path d="m14-6 9 6-9 6z" fill="#192e45"/>
   </g>
-  <text x="82" y="208" text-anchor="middle" font-weight="bold">CombRover</text>
+  <g text-anchor="middle">
+    <text class="halo" x="80" y="196" font-weight="bold">CombRover</text>
+    <text class="halo" x="400" y="196">Goal</text>
+  </g>
 
-  <path d="M24 227H456" stroke="#52697c"/>
-  <path d="M27 254h30" stroke="#82d2df" stroke-width="2"/>
-  <circle cx="57" cy="254" r="3" fill="#a8e3ea"/>
-  <text x="69" y="260">Sensor readings</text>
-  <path d="M246 254h33" stroke="#b5d884" stroke-width="3" stroke-dasharray="7 6"/>
-  <text x="290" y="260">Planned route</text>
+  <path d="M24 232H456" stroke="#52697c"/>
+  <path d="M24 266H54" stroke="#82d2df" stroke-width="2"/>
+  <circle cx="54" cy="266" r="3" fill="#a8e3ea"/>
+  <text x="68" y="272">Sensor readings</text>
+  <path d="M264 266h36" stroke="#b5d884" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="312" y="272">Planned route</text>
 </svg>
